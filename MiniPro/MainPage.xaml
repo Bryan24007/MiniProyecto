@@ -1,0 +1,71 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MiniPro.MainPage"
+             Background="Black">
+
+    <VerticalStackLayout Padding="20" Spacing="10">
+        <Label x:Name="displayLabel"
+       Text=""
+       FontSize="35"
+       TextColor="White"
+       HorizontalOptions="End"
+       Margin="0,300,0,10" />
+       
+
+
+        <Grid RowSpacing="10" ColumnSpacing="10" Grid.Row="2" >
+            <Grid.RowDefinitions>
+
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="*"/>
+            </Grid.RowDefinitions>
+
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto"/>
+                <ColumnDefinition Width="Auto"/>
+                <ColumnDefinition Width="Auto"/>
+                <ColumnDefinition Width="Auto"/>
+                <ColumnDefinition Width="Auto"/>
+            </Grid.ColumnDefinitions>
+
+            <Button Text="AC" FontSize="30" Grid.Row="0" Grid.Column="0" Clicked="Button_clean" Background="DarkBlue" HorizontalOptions="Center" VerticalOptions="Center" HeightRequest="90" WidthRequest="90" CornerRadius="50"/>
+            <Button Text="()" Grid.Row="0" FontSize="30" Grid.Column="1" BackgroundColor="DarkSlateGray" HorizontalOptions="Center" VerticalOptions="Center" HeightRequest="80" WidthRequest="80" CornerRadius="50"/>
+            <Button Text="%" Grid.Row="0" FontSize="30" Grid.Column="2" BackgroundColor="DarkSlateGray" HorizontalOptions="Center" VerticalOptions="Center" HeightRequest="80" WidthRequest="80" CornerRadius="50"/>
+            <Button Text="÷" Grid.Row="0" FontSize="30" Grid.Column="3" BackgroundColor="DarkSlateGray" HorizontalOptions="Center" VerticalOptions="Center" HeightRequest="80" WidthRequest="80" CornerRadius="50" Clicked="Button_op"/>
+
+            <Button Text="7" FontSize="30" Grid.Row="1" Grid.Column="0" BackgroundColor="Gray" HorizontalOptions="Center" VerticalOptions="Center" HeightRequest="80" WidthRequest="80" CornerRadius="50" Clicked="Button_num"/>
+            <Button Text="8" FontSize="30" Grid.Row="1" Grid.Column="1" BackgroundColor="Gray" HorizontalOptions="Center" VerticalOptions="Center" HeightRequest="80" WidthRequest="80" CornerRadius="50"  Clicked="Button_num" />
+            <Button Text="9" FontSize="30" Grid.Row="1" Grid.Column="2" BackgroundColor="Gray" HorizontalOptions="Center" VerticalOptions="Center" HeightRequest="80" WidthRequest="80" CornerRadius="50"  Clicked="Button_num" />
+            <Button Text="X" FontSize="30" Grid.Row="1" Grid.Column="3" BackgroundColor="DarkSlateGray" HorizontalOptions="Center" VerticalOptions="Center" HeightRequest="80" WidthRequest="80" CornerRadius="50" Clicked="Button_op"  />
+
+            <Button Text="4" Grid.Row="2" FontSize="30" Grid.Column="0" BackgroundColor="Gray" HorizontalOptions="Center" VerticalOptions="Center" HeightRequest="80" WidthRequest="80" CornerRadius="50" Clicked="Button_num"/>
+            <Button Text="5" Grid.Row="2" FontSize="30" Grid.Column="1" BackgroundColor="Gray" HorizontalOptions="Center" VerticalOptions="Center" HeightRequest="80" WidthRequest="80" CornerRadius="50" Clicked="Button_num"/>
+            <Button Text="6" Grid.Row="2" FontSize="30" Grid.Column="2" BackgroundColor="Gray" HorizontalOptions="Center" VerticalOptions="Center" HeightRequest="80" WidthRequest="80" CornerRadius="50" Clicked="Button_num"/>
+            <Button Text="-" Grid.Row="2" FontSize="30" Grid.Column="3" BackgroundColor="DarkSlateGray" HorizontalOptions="Center" VerticalOptions="Center" HeightRequest="80" WidthRequest="80" CornerRadius="50"  Clicked="Button_op"/>
+
+            <Button Text="1" Grid.Row="3" FontSize="30" Grid.Column="0" BackgroundColor="Gray" HorizontalOptions="Center" VerticalOptions="Center" HeightRequest="80" WidthRequest="80" CornerRadius="50" Clicked="Button_num"/>
+            <Button Text="2" Grid.Row="3" FontSize="30" Grid.Column="1" BackgroundColor="Gray" HorizontalOptions="Center" VerticalOptions="Center" HeightRequest="80" WidthRequest="80" CornerRadius="50" Clicked="Button_num"/>
+            <Button Text="3" Grid.Row="3" FontSize="30" Grid.Column="2" BackgroundColor="Gray" HorizontalOptions="Center" VerticalOptions="Center" HeightRequest="80" WidthRequest="80" CornerRadius="50" Clicked="Button_num"/>
+            <Button Text="+" Grid.Row="3" FontSize="30" Grid.Column="3" BackgroundColor="DarkSlateGray" HorizontalOptions="Center" VerticalOptions="Center" HeightRequest="80" WidthRequest="80" CornerRadius="50" Clicked="Button_op"/>
+
+            <Button Text="0" FontSize="30" Grid.Row="4" Grid.Column="0" Background="Gray" HorizontalOptions="Center" VerticalOptions="Center" HeightRequest="80" WidthRequest="80" CornerRadius="50" Clicked="Button_num"/>
+            <Button Text="." FontSize="30" Grid.Row="4" Grid.Column="1" Background="Gray" HorizontalOptions="Center" VerticalOptions="Center" HeightRequest="80" WidthRequest="80" CornerRadius="50"/>
+            <Button Text="⨂" FontSize="30" Grid.Row="4" Grid.Column="2" Background="Gray" HorizontalOptions="Center" VerticalOptions="Center" HeightRequest="80" WidthRequest="80" CornerRadius="50" Clicked="Button_borrar"/>
+            <Button Text="=" FontSize="30" Grid.Row="4" Grid.Column="3" Background="MediumPurple" HorizontalOptions="Center" VerticalOptions="Center" HeightRequest="80" WidthRequest="80" CornerRadius="50" Clicked="Button_Resultado"/>
+
+
+
+
+
+
+
+        </Grid>
+
+    </VerticalStackLayout>
+    
+
+</ContentPage>
